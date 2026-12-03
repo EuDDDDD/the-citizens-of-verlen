@@ -39,6 +39,35 @@ Please download only through the official site or Threads (@shuk3.3).
 - Official site 官方網站：https://bells-of-verlen.carrd.co/
 - Threads：https://www.threads.net/@shuk3.3
 
+## Updating｜更新到新版本
+
+When a new version comes out, download the new zip from the [release page](../../releases/latest) and unzip it.
+有新版本時，到[發布頁面](../../releases/latest)下載新的壓縮檔並解壓縮。
+
+1. Right-click the pet and choose **Quit** to close the old version.
+   在角色身上按右鍵，選「結束」，關掉舊版。
+2. Copy the `data` folder from the old folder into the new folder (next to `TheCitizensOfVerlen.exe`). Your feelings and settings carry over.
+   把舊資料夾裡的「data」資料夾複製到新資料夾（跟 `TheCitizensOfVerlen.exe` 放在一起），感受和設定就會延續。
+3. Delete the old folder and open `TheCitizensOfVerlen.exe` in the new one.
+   刪掉舊資料夾，打開新資料夾裡的 `TheCitizensOfVerlen.exe`。
+4. If the folder moved, set **Start with Windows** and your desktop shortcut again.
+   資料夾位置變了的話，「開機時自動啟動」和桌面捷徑要重新設定一次。
+
+## Removing｜不想玩了
+
+Everything the pet remembers (feelings, chosen character, settings) is kept in the `data` folder inside the game folder. Nothing is installed or saved anywhere else on your computer.
+桌寵的所有紀錄（感受、選的角色、各項設定）都放在遊戲資料夾裡的「data」資料夾，不會安裝或存到電腦的其他地方。
+
+1. If you ticked **Start with Windows**, untick it in the menu first.
+   如果有勾「開機時自動啟動」，先在選單取消勾選。
+2. Choose **Quit** to close the pet.
+   選「結束」關掉桌寵。
+3. Delete the whole folder. That's it: nothing is left behind.
+   刪掉整個資料夾就完成了，電腦裡不會留下任何桌寵的檔案。
+
+If you put the folder somewhere Windows won't let it write to (such as Program Files), the records go to `%APPDATA%\VerlenPets` instead; delete that folder too. A normal folder like Documents is recommended.
+如果把資料夾放在 Program Files 這類不能寫入的位置，紀錄會改存到 `%APPDATA%\VerlenPets`，移除時也一併刪掉。建議放在「文件」等一般資料夾。
+
 ---
 
 Hour bell sound: edited from "City Church Clock Strikes 5" on Pixabay.
